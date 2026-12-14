@@ -1,0 +1,6 @@
+sale_id,customer_id,product_id,quantity,sale_date,branch
+1001,1,101,2,2025-05-01,Karachi
+1002,2,102,1,2025-05-03,Lahore
+1003,8,101,3,,Islamabad
+1004,3,103,-2,2025-05-10,Karachi
+1005,4,105,1,2025-05-11,Lahore

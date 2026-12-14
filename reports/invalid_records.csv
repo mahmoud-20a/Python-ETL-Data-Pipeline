@@ -1,0 +1,6 @@
+customer_id,name,email,city,error,source,product_id,product_name,category,price,sale_id,quantity,sale_date,branch
+2.0,Sara Ahmed,sara.ahmed@gmail,Lahore,Invalid Email,customers,,,,,,,,
+,,,,Negative Price,products,103.0,Keyboard,Electronics,-45.0,,,,
+8.0,,,,Invalid Date; ,sales,101.0,,,,1003.0,3.0,,Islamabad
+3.0,,,,Negative Quantity; ,sales,103.0,,,,1004.0,-2.0,2025-05-10,Karachi
+2.0,,,,Missing Customer; ,sales,102.0,,,,1002.0,1.0,2025-05-03,Lahore
